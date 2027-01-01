@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/raghava2026/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/raghava2026/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/raghava2026/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raghava2026/leetcode-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2540-minimum-common-value](https://github.com/raghava2026/leetcode-solutions/tree/master/2540-minimum-common-value) |
@@ -386,4 +387,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/raghava2026/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/raghava2026/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
